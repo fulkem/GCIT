@@ -1,0 +1,7 @@
+architecture	hidden_dim	gene_embed_dim	config_relpath
+hd64_ged32	64	32	configs/architectures/hd64_ged32.json
+hd64_ged64	64	64	configs/architectures/hd64_ged64.json
+hd128_ged64	128	64	configs/architectures/hd128_ged64.json
+hd256_ged32	256	32	configs/architectures/hd256_ged32.json
+hd256_ged64	256	64	configs/architectures/hd256_ged64.json
+hd256_ged128	256	128	configs/architectures/hd256_ged128.json

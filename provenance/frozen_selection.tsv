@@ -1,0 +1,10 @@
+target_line	variant	architecture	hidden_dim	gene_embed_dim	config_path	innovation_weight	rank_weight	epoch	selection_mode
+HCT116	real	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+HCT116	rewired	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+HCT116	nograph	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+LS174T	real	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+LS174T	rewired	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+LS174T	nograph	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+SW480	real	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+SW480	rewired	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection
+SW480	nograph	hd64_ged32	64	32	gcit_v3/configs/architectures/hd64_ged32.json	1.0	0.0	200	fixed_retrospective_recipe_no_selection

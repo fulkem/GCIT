@@ -1,0 +1,6 @@
+{
+  "training": {
+    "hidden_dim": 64,
+    "gene_embed_dim": 64
+  }
+}

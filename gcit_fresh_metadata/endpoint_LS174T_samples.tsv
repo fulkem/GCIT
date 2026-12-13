@@ -1,0 +1,5 @@
+sample	gsm	cell_line	time_h	condition	accession	file	gene_column	count_column
+LS174T_Control_1	GSM8058278	LS174T	72	siControl	GSE254833	data/standardized_v3/endpoint_LS174T_counts.tsv	source_id	LS174T_Control_1
+LS174T_Control_2	GSM8058279	LS174T	72	siControl	GSE254833	data/standardized_v3/endpoint_LS174T_counts.tsv	source_id	LS174T_Control_2
+LS174T_KRAS_1	GSM8058280	LS174T	72	siKRAS	GSE254833	data/standardized_v3/endpoint_LS174T_counts.tsv	source_id	LS174T_KRAS_1
+LS174T_KRAS_2	GSM8058281	LS174T	72	siKRAS	GSE254833	data/standardized_v3/endpoint_LS174T_counts.tsv	source_id	LS174T_KRAS_2

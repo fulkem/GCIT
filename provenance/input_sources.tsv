@@ -1,0 +1,12 @@
+path	sha256	url
+data/mapping/gencode.v43.chr_patch_hapl_scaff.annotation.gtf.gz	b353c450c16a0e29c0f33af088331530a6dfb804badc033c14ebdf498881277f	https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_43/gencode.v43.chr_patch_hapl_scaff.annotation.gtf.gz
+data/mapping/hgnc_complete_set.txt	806c55f9a3527fe220c9d99846677181534529f1231c76e97c015eaa51b96eed	https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+data/interactomes/9606.protein.links.v12.0.txt.gz	3e22f32572211aa341d5b4bd08d30c32e693e294603202120936872f87719d4f	https://stringdb-downloads.org/download/protein.links.v12.0/9606.protein.links.v12.0.txt.gz
+data/interactomes/9606.protein.aliases.v12.0.txt.gz	b65f730b993ed0c1bd72edf4565d3d425db42861101b29699704810e8f125680	https://stringdb-downloads.org/download/protein.aliases.v12.0/9606.protein.aliases.v12.0.txt.gz
+data/interactomes/9606.protein.info.v12.0.txt.gz	144de4b0d98c6a7dfde6ddc2591cf88657f27b989eadff4f501450c3ed1f0f1c	https://stringdb-downloads.org/download/protein.info.v12.0/9606.protein.info.v12.0.txt.gz
+data/interactomes/hippie_v2_3.txt.gz	9fe47c0b1627742c36ccdbc628c2d703fea4bfb9c320313dcae639836b68f4ea	https://cbdm-01.zdv.uni-mainz.de/hippie/downloads/hippie_v2_3.txt.gz
+data/interactomes/BIOGRID-ORGANISM-4.4.240.tab3.zip	df877fef93438923c90dc0daae163aaaabd1c395cbc824d02e9318703c24bc1c	https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-4.4.240/BIOGRID-ORGANISM-4.4.240.tab3.zip
+data/interactomes/omnipath_snapshot.tsv	c7e7d6f9aecdc3e96e30ba379699600417ec41fd537a870b3019072b3b829066	https://omnipathdb.org/interactions?datasets=omnipath&organisms=9606&genesymbols=yes&fields=sources,references&format=tsv
+data/interactomes/intact_snapshot.zip	f1bf0dfcccaa81119572f8a56a1c155e41a083851b82d48076347897334702f6	https://ftp.ebi.ac.uk/pub/databases/intact/current/psimitab/intact.zip
+data/imported/longitudinal_counts.tsv	1ed0d3d3b34f4f825c9a63715f07180b2d593ac8b9593a3fe68354c058dcb282	
+data/interactomes/download_sources.tsv	231ac718282f0bc0b035d0e22beb261382a5d9ee3d9179d179d919db7a666b74	

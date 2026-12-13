@@ -1,0 +1,7 @@
+sample	gsm	cell_line	time_h	condition	accession	file	gene_column	count_column
+SW837_Control_1	GSM8671619	SW837	72	siControl	GSE283752	data/standardized_v3/endpoint_SW837_counts.tsv	source_id	SW837_Control_1
+SW837_Control_2	GSM8671620	SW837	72	siControl	GSE283752	data/standardized_v3/endpoint_SW837_counts.tsv	source_id	SW837_Control_2
+SW837_Control_3	GSM8671621	SW837	72	siControl	GSE283752	data/standardized_v3/endpoint_SW837_counts.tsv	source_id	SW837_Control_3
+SW837_KRAS_1	GSM8671622	SW837	72	siKRAS	GSE283752	data/standardized_v3/endpoint_SW837_counts.tsv	source_id	SW837_KRAS_1
+SW837_KRAS_2	GSM8671623	SW837	72	siKRAS	GSE283752	data/standardized_v3/endpoint_SW837_counts.tsv	source_id	SW837_KRAS_2
+SW837_KRAS_3	GSM8671624	SW837	72	siKRAS	GSE283752	data/standardized_v3/endpoint_SW837_counts.tsv	source_id	SW837_KRAS_3

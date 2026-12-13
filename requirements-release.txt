@@ -1,0 +1,4 @@
+-r gcit_v3/requirements.txt
+openpyxl
+pytest
+matplotlib

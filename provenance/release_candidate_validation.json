@@ -1,0 +1,108 @@
+{
+  "status": "STAGING_ONLY",
+  "training_code_fingerprints": 17,
+  "completion_manifests": 216,
+  "original_evaluation_hashes": 110,
+  "aggregate_original_eval_files": 103,
+  "python_syntax_files": 90,
+  "shell_syntax_files": 16,
+  "full_pytest": "55 passed in 72.53 seconds",
+  "fresh_replay": "not executed",
+  "release_license": "pending",
+  "original_evaluation_source": "private publication-results archive gcit_publication_results.tar.gz",
+  "analysis_script_local_zip_matches": 2,
+  "analysis_script_VALAR_matches": "2 of 2 included scientific scripts byte-identical; preliminary plotting script excluded",
+  "private_archive_member_checks": "110 verified, including six timing tables",
+  "endpoint_orientation": "count-based sign check passed all three lines",
+  "regenerated_topology_duplicate": "removed",
+  "independent_review_non_pytorch_tests": "33 passed (reviewer-reported; not a full suite)",
+  "redistribution_gate": "uncleared third-party inputs and derived graphs excluded; public release pending rights approval",
+  "final_valar_validation": {
+    "packaged_code_regression_tests": {
+      "status": "PASS",
+      "passed": 55,
+      "failed": 0,
+      "elapsed_seconds": 72.53,
+      "scope": "Packaged code in existing VALAR environment"
+    },
+    "private_archive_members": {
+      "status": "PASS",
+      "verified_evaluation_files": 110,
+      "verified_gene_transition_timing_files": 6
+    },
+    "scientific_analysis_scripts": {
+      "status": "PASS",
+      "verified": 2,
+      "files": {
+        "gcit_direction_audit_v1/response_direction_audit.py": {
+          "status": "PASS",
+          "sha256": "7ce3f111097532635c819a64129875ffe580accfb26480de0160366b97ce4aa9",
+          "comparison": "byte_identical"
+        },
+        "gcit_publication_v1/summarize_results.py": {
+          "status": "PASS",
+          "sha256": "adcb3c08633513a75fd2f3aa7156cda0fe42f48a74cbdf725292f09f42d84822",
+          "comparison": "byte_identical"
+        }
+      }
+    },
+    "preliminary_plotting_script": {
+      "status": "DEFERRED",
+      "reason": "Excluded pending figure redesign; not executed on VALAR",
+      "executed_on_valar": false,
+      "affects_frozen_scientific_results": false,
+      "included_in_release": false
+    },
+    "publication_archive_backup": {
+      "status": "PASS",
+      "sha256": "41d577b40b7757d8faa17969bdb66178b542876e64281c0e6cbd59c88f0990c1",
+      "bytes": 24484015,
+      "byte_identical": true,
+      "gene_transition_timing_files": 6
+    },
+    "publication_readme": {
+      "status": "PASS"
+    },
+    "independent_fresh_installation_replay": {
+      "status": "NOT_TESTED"
+    },
+    "public_release": {
+      "status": "PENDING_APPROVAL",
+      "third_party_graph_inputs_included": false,
+      "author_approval_required": true,
+      "redistribution_rights_approval_required": true
+    },
+    "validation_evidence_backup": {
+      "status": "PASS",
+      "scope": "Private validation logs archived and checksum verified on VALAR (reported run); not included in software candidate"
+    }
+  },
+  "dataset_deposit": {
+    "doi": "10.5281/zenodo.25163898",
+    "doi_url": "https://doi.org/10.5281/zenodo.25163898",
+    "status": "RESERVED",
+    "evidence": "Reserved identifier recorded by depositor; publication/access not independently confirmed",
+    "publication_confirmed": false,
+    "file_access": "Restricted selected in draft; final access unconfirmed",
+    "software_doi": "NOT_ISSUED"
+  },
+  "documentation_revision": {
+    "scope": "Public-facing documentation and results-only verification; retained scientific implementation unchanged",
+    "original_regression_tests_rerun": false,
+    "independent_full_replay": "NOT_TESTED",
+    "public_release_authorization": "NOT_ESTABLISHED",
+    "verification_environment": "Python 3.13.5, existing local environment; not fresh installation",
+    "preserved_results_candidate_checks": {
+      "included_file_hashes": 143,
+      "original_evaluation_artifacts": 103,
+      "intentional_omissions": 7,
+      "table_row_count_checks": 8,
+      "paired_signflip_tests": 810,
+      "topological_arithmetic_rows": 3600,
+      "numerical_renderer_cells": 349,
+      "direct_method_evaluator_rows": 270,
+      "direct_method_paired_seed_rows": 3240
+    },
+    "dataset_record_download_tested": false
+  }
+}

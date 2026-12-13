@@ -1,0 +1,5 @@
+sample	gsm	cell_line	time_h	condition	accession	file	gene_column	count_column
+HCT116_Control_1	GSM8058274	HCT116	72	siControl	GSE254832	data/standardized_v3/endpoint_HCT116_counts.tsv	source_id	HCT116_Control_1
+HCT116_Control_2	GSM8058275	HCT116	72	siControl	GSE254832	data/standardized_v3/endpoint_HCT116_counts.tsv	source_id	HCT116_Control_2
+HCT116_KRAS_1	GSM8058276	HCT116	72	siKRAS	GSE254832	data/standardized_v3/endpoint_HCT116_counts.tsv	source_id	HCT116_KRAS_1
+HCT116_KRAS_2	GSM8058277	HCT116	72	siKRAS	GSE254832	data/standardized_v3/endpoint_HCT116_counts.tsv	source_id	HCT116_KRAS_2
